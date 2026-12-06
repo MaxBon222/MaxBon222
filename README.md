@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-I'm Max a Software Developer college student based in England.<br><br>I have a passion for designing and building many types of projects.<br><br> I specialize in Python programming and possess extensive knowledge in medical simulation technology.<br>
+I'm Max a Software Developer college student based in England.<br><br>I have a passion for designing and building many types of projects.<br><br> I specialize in Python programming and possess knowledge in medical simulation technology.<br>
 
 
 ## 🌐 Socials:
