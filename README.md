@@ -16,4 +16,3 @@ I'm Max a Software Developer college student based in England.<br><br>I have a p
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=MaxBon222&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
